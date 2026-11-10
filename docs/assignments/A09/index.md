@@ -12,19 +12,20 @@ Support Frame Design: Design a rigid support that holds the two shaft centerline
 
 ## Analyze
 
-pic of math
+<img width="702" height="456" alt="Screenshot 2026-11-10 at 12 25 42 AM" src="https://github.com/user-attachments/assets/738152ac-4046-41e5-bc4e-a9630ca0c319" />
 
 Belt design Conclusion: The preliminary selection is a 1/4 in polyurethane round belt with a theoretical circumference of approximately 19.4 in. The calculated operating tensions are 7.00 lbf tight side and 3.00 lbf loose side. The calculated tensile stress is 142.6 psi and the resulting factor of safety is 3.30. The assumed capstan model predicts no slip. 
 
-pic of math 
+<img width="702" height="377" alt="Screenshot 2026-11-10 at 12 26 04 AM" src="https://github.com/user-attachments/assets/a888ab9a-6b21-4d11-9eb7-2ba5181091aa" />
 
 Shaft design Conclusion: Under the stated simplified loading and assumed 60 ksi yield strength, the calculated minimum shaft diameter is approximately 0.148 in. A 0.250 in shaft is selected to match the bearing bore and provide additional margin. The selected material's actual heat treatment and mechanical properties must be confirmed.
 
-Pic
+<img width="702" height="377" alt="Screenshot 2026-11-10 at 12 26 22 AM" src="https://github.com/user-attachments/assets/e919ba55-6d66-4609-ad2a-96a8aa282dad" />
 
 Journal Bearing design conclusion: The preliminary 0.250 in × 0.500 in journal has a projected pressure of 80.0 psi, a surface velocity of 98.2 ft/min, and a PV value of 7,856 psi·ft/min using a conservative 10 lbf load. Oil-impregnated sintered bronze is the candidate material.
 
-pic
+<img width="746" height="190" alt="Screenshot 2026-11-10 at 12 26 47 AM" src="https://github.com/user-attachments/assets/e0b9d907-e44e-41de-96d5-b3e81f013550" />
+
 
 Frame support Conclusion: The preliminary 1.00 in × 0.250 in aluminum crossmember has a calculated bending stress of 1,200 psi and a center deflection of approximately 0.00200 in under the simplified 10 lbf load. The estimated yield-based factor of safety is 29.2 using the assumed 35 ksi yield strength. 
 
@@ -33,6 +34,4 @@ Frame support Conclusion: The preliminary 1.00 in × 0.250 in aluminum crossmemb
 This design showed how the belt, pulleys, shafts, bearings, and frame must be treated as one connected mechanical system. Changing the belt tension changes the torque that can be transmitted and also changes the radial load applied to the shafts and bearings. The belt calculation required both a strength check and a no-slip check: selecting a belt with sufficient cross-sectional area alone does not establish that friction can transfer the required torque. The shaft design also demonstrated that bending and torsion can act at the same time, so the shaft diameter should be based on a combined-stress criterion rather than a torsion-only equation. The bearing calculation connected shaft diameter and rotational speed to projected pressure, surface velocity, and PV performance. Finally, the frame must preserve shaft alignment while limiting bending and deflection. A major lesson from this assignment is that design assumptions must be identified and verified. 
 
 
-
-## Communicate
-
+Time taken- 9 hours
