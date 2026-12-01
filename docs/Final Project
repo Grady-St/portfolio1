@@ -28,3 +28,8 @@ Overall, my research shows that automatic window systems can be designed in seve
 I do not plan to completely change my design because the current components should be enough to demonstrate the main idea. However, I may need to improve the sensor wiring and adjust the code so the servo responds reliably. I could also consider adding a limit switch in the future to prevent the servo mechanism from moving beyond its intended range.
 My next goal is to get consistent readings from both sensors, combine them into one working program, and demonstrate the automatic window movement.
 
+-------------------------------
+
+Nov 30 
+We ended up removing the temperature sensor and got the light sensor to not read max and changed some wiring around so we have met our goal for this check in.  There is still some bugs to figure out becuase the light sensor is very sensitive and is picking uo light from the arduino itself and we have to chage the delay in response time as well as the min light reading to close the window and the max reading to open the window.
+
